@@ -1,7 +1,7 @@
 # DSA Python Practice 🚀
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-![Problems Solved](https://img.shields.io/badge/Solved-11-brightgreen)
+![Problems Practiced](https://img.shields.io/badge/Practiced-12-brightgreen)
 ![Platform](https://img.shields.io/badge/Platform-LeetCode-orange)
 
 Data Structures and Algorithms problems solved in Python while preparing for coding interviews, placements and technical exams. Every solution includes the idea behind it, a brute-force vs. optimised comparison where relevant, and a time/space complexity analysis.
@@ -11,7 +11,7 @@ Data Structures and Algorithms problems solved in Python while preparing for cod
 | #  | Problem | Topic | Difficulty | Pattern | Time | Space | Solution |
 |----|---------|-------|:----------:|---------|------|-------|----------|
 | 1  | [Two Sum](https://leetcode.com/problems/two-sum/) | Array, Hash Map | 🟢 Easy | Hash Map (complement lookup) | O(n) | O(n) | [Code](Arrays/001_Two_Sum.py) |
-| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Array | 🟡 Medium | Sorting + Two Pointers | O(n²) | O(1)* | [Code](Arrays/015_Three_Sum.py) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Array | 🟡 Medium | Sorting + Two Pointers | O(n²) | O(1)* | [Code](Arrays/015_Three_Sum.py) |\n| 259 | [3Sum Smaller](https://leetcode.com/problems/3sum-smaller/) 🔒 Premium | Array | 🟡 Medium | Sorting + Two Pointers / Counting | O(n²) | O(1)* | [Code](Arrays/259_Three_Sum_Smaller.py) |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Linked List | 🟢 Easy | Single Pointer | O(n) | O(1) | [Code](Linked_List/083_Remove_Duplicates.py) |
 | 167 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Array | 🟡 Medium | Two Pointers | O(n) | O(1) | [Code](Arrays/167_Two_Sum_II.py) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Array | 🟢 Easy | Two Pointers | O(n) | O(1) | [Code](Arrays/283_Move_Zeroes.py) |
@@ -105,9 +105,9 @@ class Solution:
 ## 🧠 Patterns Learned
 
 - **Hash Map lookup** – replace an inner loop with O(1) membership checks (Two Sum).
-- **Single / two pointers** – exploit sorted order and in-place traversal (Remove Duplicates, Two Sum II, Move Zeroes, Reverse String, 3Sum).\n- **Frequency counting** – use a hash map to count characters (Valid Anagram, First Unique Character).\n- **String manipulation** – split, reverse and join words (Reverse Words).\n- **Math and hashing** – use expected sums and sets (Missing Number, Contains Duplicate).
+- **Single / two pointers** – exploit sorted order and in-place traversal (Remove Duplicates, Two Sum II, Move Zeroes, Reverse String, 3Sum, 3Sum Smaller).\n- **Frequency counting** – use a hash map to count characters (Valid Anagram, First Unique Character).\n- **String manipulation** – split, reverse and join words (Reverse Words).\n- **Math and hashing** – use expected sums and sets (Missing Number, Contains Duplicate).
 
-*(New patterns get added here as problems are solved.)*
+*(3Sum Smaller is a LeetCode Premium problem; solution practiced locally.)*
 
 ## 🎯 Learning Goals
 
@@ -134,9 +134,9 @@ class Solution:
 | Difficulty | Solved |
 |------------|-------:|
 | 🟢 Easy    | 9 |
-| 🟡 Medium  | 2 |
+| 🟡 Medium  | 3 |
 | 🔴 Hard    | 0 |
-| **Total**  | **11** |
+| **Total**  | **12** |
 
 ## ▶️ Running a Solution
 
