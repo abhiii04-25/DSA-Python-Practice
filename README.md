@@ -11,7 +11,9 @@ Data Structures and Algorithms problems solved in Python while preparing for cod
 | #  | Problem | Topic | Difficulty | Pattern | Time | Space | Solution |
 |----|---------|-------|:----------:|---------|------|-------|----------|
 | 1  | [Two Sum](https://leetcode.com/problems/two-sum/) | Array, Hash Map | 🟢 Easy | Hash Map (complement lookup) | O(n) | O(n) | [Code](Arrays/001_Two_Sum.py) |
-| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Array | 🟡 Medium | Sorting + Two Pointers | O(n²) | O(1)* | [Code](Arrays/015_Three_Sum.py) |\n| 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Array | 🟡 Medium | Sorting + Two Pointers | O(n²) | O(1)* | [Code](Arrays/016_Three_Sum_Closest.py) |\n| 259 | [3Sum Smaller](https://leetcode.com/problems/3sum-smaller/) 🔒 Premium | Array | 🟡 Medium | Sorting + Two Pointers / Counting | O(n²) | O(1)* | [Code](Arrays/259_Three_Sum_Smaller.py) |
+| 15 | [3Sum](https://leetcode.com/problems/3sum/) | Array | 🟡 Medium | Sorting + Two Pointers | O(n²) | O(1)* | [Code](Arrays/015_Three_Sum.py) |
+| 16 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Array | 🟡 Medium | Sorting + Two Pointers | O(n²) | O(1)* | [Code](Arrays/016_Three_Sum_Closest.py) |
+| 259 | [3Sum Smaller](https://leetcode.com/problems/3sum-smaller/) 🔒 Premium | Array | 🟡 Medium | Sorting + Two Pointers / Counting | O(n²) | O(1)* | [Code](Arrays/259_Three_Sum_Smaller.py) |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Linked List | 🟢 Easy | Single Pointer | O(n) | O(1) | [Code](Linked_List/083_Remove_Duplicates.py) |
 | 167 | [Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Array | 🟡 Medium | Two Pointers | O(n) | O(1) | [Code](Arrays/167_Two_Sum_II.py) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Array | 🟢 Easy | Two Pointers | O(n) | O(1) | [Code](Arrays/283_Move_Zeroes.py) |
@@ -20,7 +22,9 @@ Data Structures and Algorithms problems solved in Python while preparing for cod
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | String | 🟡 Medium | Split, Reverse & Join | O(n) | O(n) | [Code](Strings/151_Reverse_Words_in_a_String.py) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | String | 🟢 Easy | Hash Map / Frequency Count | O(n) | O(1) | [Code](Strings/387_First_Unique_Character.py) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Array | 🟢 Easy | Math / Sum | O(n) | O(1) | [Code](Arrays/268_Missing_Number.py) |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Array | 🟢 Easy | Hash Set | O(n) | O(n) | [Code](Arrays/217_Contains_Duplicate.py) |\n| GfG | [Maximum Sum Subarray of Size K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Array | 🟢 Easy | Fixed-Size Sliding Window | O(n) | O(1) | [Code](Arrays/GFG_Maximum_Sum_Subarray_of_Size_K.py) |\n
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Array | 🟢 Easy | Hash Set | O(n) | O(n) | [Code](Arrays/217_Contains_Duplicate.py) |
+| GfG | [Maximum Sum Subarray of Size K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Array | 🟢 Easy | Fixed-Size Sliding Window | O(n) | O(1) | [Code](Arrays/GFG_Maximum_Sum_Subarray_of_Size_K.py) |
+
 
 ## 🗂️ Repository Structure
 
@@ -29,12 +33,13 @@ DSA-Python-Practice/
 ├── README.md
 ├── Arrays/
 │   ├── 001_Two_Sum.py
-│   └── 015_Three_Sum.py
+│   ├── 015_Three_Sum.py
+│   └── GFG_Maximum_Sum_Subarray_of_Size_K.py
 └── Linked_List/
     └── 083_Remove_Duplicates.py
 ```
 
-Files are named `<LeetCode number>_<Problem_Name>.py` and grouped by topic.
+Files are named by problem number or platform/problem title and grouped by topic.
 
 ## 💡 Featured Solutions
 
@@ -104,8 +109,13 @@ class Solution:
 
 ## 🧠 Patterns Learned
 
+- **Fixed-size Sliding Window** – maintain a running sum by subtracting the outgoing element and adding the incoming element (GfG Maximum Sum Subarray of Size K).
+
 - **Hash Map lookup** – replace an inner loop with O(1) membership checks (Two Sum).
-- **Single / two pointers** – exploit sorted order and in-place traversal (Remove Duplicates, Two Sum II, Move Zeroes, Reverse String, 3Sum, 3Sum Closest, 3Sum Smaller).\n- **Frequency counting** – use a hash map to count characters (Valid Anagram, First Unique Character).\n- **String manipulation** – split, reverse and join words (Reverse Words).\n- **Math and hashing** – use expected sums and sets (Missing Number, Contains Duplicate).
+- **Single / two pointers** – exploit sorted order and in-place traversal (Remove Duplicates, Two Sum II, Move Zeroes, Reverse String, 3Sum, 3Sum Closest, 3Sum Smaller).
+- **Frequency counting** – use a hash map to count characters (Valid Anagram, First Unique Character).
+- **String manipulation** – split, reverse and join words (Reverse Words).
+- **Math and hashing** – use expected sums and sets (Missing Number, Contains Duplicate).
 
 *(3Sum Smaller is a LeetCode Premium problem; solution practiced locally.)*
 
@@ -122,6 +132,7 @@ class Solution:
 - [x] Arrays & Hash Maps (started)
 - [x] Linked Lists (started)
 - [ ] Strings
+- [x] Sliding Window (started)
 - [ ] Two Pointers
 - [ ] Stacks & Queues
 - [ ] Binary Search
