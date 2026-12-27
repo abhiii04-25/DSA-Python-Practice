@@ -1,8 +1,8 @@
 # DSA Python Practice 🚀
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-![Problems Practiced](https://img.shields.io/badge/Practiced-13-brightgreen)
-![Platform](https://img.shields.io/badge/Platform-LeetCode-orange)
+![Problems Practiced](https://img.shields.io/badge/Practiced-14-brightgreen)
+![Platform](https://img.shields.io/badge/Platform-LeetCode%20%7C%20GfG-orange)
 
 Data Structures and Algorithms problems solved in Python while preparing for coding interviews, placements and technical exams. Every solution includes the idea behind it, a brute-force vs. optimised comparison where relevant, and a time/space complexity analysis.
 
@@ -20,7 +20,7 @@ Data Structures and Algorithms problems solved in Python while preparing for cod
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | String | 🟡 Medium | Split, Reverse & Join | O(n) | O(n) | [Code](Strings/151_Reverse_Words_in_a_String.py) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | String | 🟢 Easy | Hash Map / Frequency Count | O(n) | O(1) | [Code](Strings/387_First_Unique_Character.py) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Array | 🟢 Easy | Math / Sum | O(n) | O(1) | [Code](Arrays/268_Missing_Number.py) |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Array | 🟢 Easy | Hash Set | O(n) | O(n) | [Code](Arrays/217_Contains_Duplicate.py) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Array | 🟢 Easy | Hash Set | O(n) | O(n) | [Code](Arrays/217_Contains_Duplicate.py) |\n| GfG | [Maximum Sum Subarray of Size K](https://www.geeksforgeeks.org/problems/max-sum-subarray-of-size-k5313/1) | Array | 🟢 Easy | Fixed-Size Sliding Window | O(n) | O(1) | [Code](Arrays/GFG_Maximum_Sum_Subarray_of_Size_K.py) |\n
 
 ## 🗂️ Repository Structure
 
@@ -122,7 +122,7 @@ class Solution:
 - [x] Arrays & Hash Maps (started)
 - [x] Linked Lists (started)
 - [ ] Strings
-- [ ] Two Pointers & Sliding Window
+- [ ] Two Pointers
 - [ ] Stacks & Queues
 - [ ] Binary Search
 - [ ] Recursion & Backtracking
@@ -136,7 +136,7 @@ class Solution:
 | 🟢 Easy    | 9 |
 | 🟡 Medium  | 4 |
 | 🔴 Hard    | 0 |
-| **Total**  | **13** |
+| **Total**  | **14** |
 
 ## ▶️ Running a Solution
 
